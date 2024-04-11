@@ -1,0 +1,1 @@
+In order to change the firmware on the revision 5 of the Thermosmart a push from the webserver needs to take place. There are three steps to take, which is easiest to 
