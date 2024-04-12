@@ -50,4 +50,4 @@ INFO:root:Starting httpd...
 
 </kbd></pre>
 
-In the example above we start the webserver on port 80. The username and password should match the sticker that's on the Thermosmart. The patched hostname and port (homeassistant.local:3888) should match the host your would like the Thermosmart to connect to.
+In the example above we start the webserver on port 80. The username and password should match the sticker that's on the Thermosmart. The patched hostname and port (homeassistant.local:3888) should match the host you would like the Thermosmart to connect to.
