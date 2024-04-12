@@ -1,6 +1,22 @@
-In order to change the firmware on the revision 5 of the Thermosmart a firmware push update from the webserver needs to take place. As the Thermosmart is cloud connected, we have to simulate that functionality. There are four steps to take, which can certainly be done with Linux, but in Windows this is very easy to do.
+In order to change the firmware on the revision 5 of the Thermosmart a firmware push update from the webserver needs to take place. As the Thermosmart is cloud connected, we have to simulate that functionality. There are four steps to take, which can certainly be done with Linux, but in Windows this is very easy to do. 
 
-1. Setup a MITM (Man-in-the-middle) WIFI endpoint on your local machine
-2. Connect Thermosmart to your local machine WIFI endpoint
+1. Setup a Mobile WIFI Hotspot on your local machine
+2. Connect Thermosmart to your hotspot
 3. Modify hosts file so hw.thermosmart.nl is resolved to your local IP
-4. Start the firmware update server that simulates hw.thermosmart.nl
+4. Start firmware update server that simulates hw.thermosmart.nl
+
+The following proces has been tested with Windows 11 but should also work with Windows 10:
+
+![hotspot1](https://github.com/wichers/thermostart/assets/578199/c7f24b43-eaf4-42d0-9caa-6ffbbe390cd2)
+
+Make sure your connection is set to 2.4Ghz and enable your hotspot. You can now connect the Thermosmart to your machine.
+
+![hotspot2](https://github.com/wichers/thermostart/assets/578199/c1100806-e4f5-4c3f-a422-b8c52770eee1)
+
+Here you will see the IP address of your Thermosmart. Take note of this IP-address (on the example, this is 192.168.137.176), on your machine it will defer. The gateway address of your hotspot is same as the client IP but the last octet should be changed to '1'. So the gateway IP becomes 192.168.137.1. 
+
+The gateway IP is used in our hosts file. Open Notepad with Administrator permissions and open the hosts file (C:\Windows\System32\drivers\etc\hosts). Now you add the 'hw.thermosmart.nl 192.168.137.1' entry to your host file.
+
+![hosts](https://github.com/wichers/thermostart/assets/578199/bd0f4408-e2c0-4d5b-b016-53ab162ba023)
+
+
