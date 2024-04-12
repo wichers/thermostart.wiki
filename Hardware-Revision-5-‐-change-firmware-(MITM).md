@@ -13,9 +13,9 @@ Make sure your connection is set to 2.4Ghz and enable your hotspot. You can now 
 
 ![hotspot2](https://github.com/wichers/thermostart/assets/578199/c1100806-e4f5-4c3f-a422-b8c52770eee1)
 
-Here you will see the IP address of your Thermosmart. Take note of this IP-address (on the example, this is 192.168.137.176), on your machine it will defer. The gateway address of your hotspot is same as the client IP but the last octet should be changed to '1'. So the gateway IP becomes 192.168.137.1. 
+Here you will see the IP address of your Thermosmart. Take note of this IP-address (on the example, this is 192.168.137.176), on your machine it will defer. The gateway address of your hotspot is same as the client IP but the last octet should be changed to '1'. So your gateway IP becomes 192.168.137.1, you need to add this IP address to your hosts entry.
 
-The gateway IP is used in our hosts file. Open Notepad with Administrator permissions and open the hosts file (C:\Windows\System32\drivers\etc\hosts). Now you add the 'hw.thermosmart.nl 192.168.137.1' entry to your host file.
+Open Notepad with Administrator permissions and open the hosts file (C:\Windows\System32\drivers\etc\hosts). Now you add the 'hw.thermosmart.nl 192.168.137.1' entry to your host file.
 
 ![hosts](https://github.com/wichers/thermostart/assets/578199/bd0f4408-e2c0-4d5b-b016-53ab162ba023)
 
