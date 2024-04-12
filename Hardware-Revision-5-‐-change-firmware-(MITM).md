@@ -2,7 +2,7 @@ In order to change the firmware on the revision 5 of the Thermosmart a firmware 
 
 1. Setup a Mobile WIFI Hotspot on your local machine
 2. Connect Thermosmart to your hotspot
-3. Modify hosts file so hw.thermosmart.nl is resolved to your local IP
+3. Modify local hosts file so hw.thermosmart.nl is resolved to your local IP
 4. Start firmware update server that simulates hw.thermosmart.nl
 
 The following proces has been tested with Windows 11 but should also work with Windows 10:
