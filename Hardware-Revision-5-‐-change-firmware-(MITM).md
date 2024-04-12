@@ -40,4 +40,14 @@ options:
                         The TCP port to patch
   --do-not-patch-yourowl, --no-do-not-patch-yourowl
                         Allow existance of my.yourowl.com or hw.yourowl.com in this firmware
+
+D:\>tsfwutil.exe serve --port 80 --username ITXXXXX --password YYYYYY --hw 5 --enablepatch --patch-hostname homeassistant.local --patch-port 3888
+INFO:root:Patching hostname to homeassistant.local
+INFO:root:Patching port to 3888
+INFO:root:Replacing 'hw.yourowl.com' domain with 'thermosmart'
+INFO:root:Listening to port 80
+INFO:root:Starting httpd...
+
 </kbd></pre>
+
+In the example above we start the webserver on port 80. The username and password should match the sticker that's on the Thermosmart. The patched hostname and port (homeassistant.local:3888) should match the host your would like the Thermosmart to connect to.
