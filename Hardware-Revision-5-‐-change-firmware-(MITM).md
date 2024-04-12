@@ -19,4 +19,24 @@ The gateway IP is used in our hosts file. Open Notepad with Administrator permis
 
 ![hosts](https://github.com/wichers/thermostart/assets/578199/bd0f4408-e2c0-4d5b-b016-53ab162ba023)
 
+Download the [latest](https://github.com/wichers/thermostart/releases/tag/1.0.2) Thermostart Firmware Utility. In case you don't want the prebuild binary you can download the utility [here](https://raw.githubusercontent.com/wichers/thermostart/main/services/web/thermostart/ts/utils.py).
 
+`usage: tsfwutil serve [-h] [--port PORT] --username USERNAME --password PASSWORD --hw HW
+                      [--enablepatch | --no-enablepatch] [--patch-hostname PATCH_HOSTNAME] [--patch-port PATCH_PORT]
+                      [--do-not-patch-yourowl | --no-do-not-patch-yourowl]
+
+options:
+  -h, --help            show this help message and exit
+  --port PORT           Server port to listen to
+  --username USERNAME   Username used for device matching
+  --password PASSWORD   Password used for decryption
+  --hw HW               ThermoSmart hardware version
+  --enablepatch, --no-enablepatch
+                        --enablePatch firmware?
+  --patch-hostname PATCH_HOSTNAME
+                        The hostname/ip to patch
+  --patch-port PATCH_PORT
+                        The TCP port to patch
+  --do-not-patch-yourowl, --no-do-not-patch-yourowl
+                        Allow existance of my.yourowl.com or hw.yourowl.com in this firmware
+`
