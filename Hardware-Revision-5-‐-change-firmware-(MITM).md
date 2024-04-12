@@ -21,7 +21,8 @@ The gateway IP is used in our hosts file. Open Notepad with Administrator permis
 
 Download the [latest](https://github.com/wichers/thermostart/releases/tag/1.0.2) Thermostart Firmware Utility. In case you don't want the prebuild binary you can download the utility [here](https://raw.githubusercontent.com/wichers/thermostart/main/services/web/thermostart/ts/utils.py).
 
-`usage: tsfwutil serve [-h] [--port PORT] --username USERNAME --password PASSWORD --hw HW
+<kbd>
+usage: tsfwutil serve [-h] [--port PORT] --username USERNAME --password PASSWORD --hw HW
                       [--enablepatch | --no-enablepatch] [--patch-hostname PATCH_HOSTNAME] [--patch-port PATCH_PORT]
                       [--do-not-patch-yourowl | --no-do-not-patch-yourowl]
 
@@ -39,4 +40,4 @@ options:
                         The TCP port to patch
   --do-not-patch-yourowl, --no-do-not-patch-yourowl
                         Allow existance of my.yourowl.com or hw.yourowl.com in this firmware
-`
+</kbd>
