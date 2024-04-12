@@ -19,7 +19,7 @@ Open Notepad with Administrator permissions and open the hosts file (C:\Windows\
 
 ![hosts](https://github.com/wichers/thermostart/assets/578199/bd0f4408-e2c0-4d5b-b016-53ab162ba023)
 
-Download the [latest](https://github.com/wichers/thermostart/releases/tag/1.0.2) Thermostart Firmware Utility. In case you don't want the prebuild binary you can download the utility [here](https://raw.githubusercontent.com/wichers/thermostart/main/services/web/thermostart/ts/utils.py).
+Download the [latest](https://github.com/wichers/thermostart/releases/tag/1.0.2) Thermostart Firmware Utility. In case you don't want the prebuild Windows binary you can download the utility [here](https://raw.githubusercontent.com/wichers/thermostart/main/services/web/thermostart/ts/utils.py).
 
 <pre><kbd>
 usage: tsfwutil serve [-h] [--port PORT] --username USERNAME --password PASSWORD --hw HW
@@ -50,4 +50,4 @@ INFO:root:Starting httpd...
 
 </kbd></pre>
 
-In the example above we start the webserver on port 80. The username and password should match the sticker that's on the Thermosmart. The patched hostname and port (homeassistant.local:3888) should match the host you would like the Thermosmart to connect to.
+In the example above we start the webserver on port 80. The username and password should match the sticker that's on the Thermosmart. The patched hostname and port (homeassistant.local:3888) should match the host you would like the Thermosmart to connect to. After starting the httpd server your Thermosmart will connect and will update its own firmware.
