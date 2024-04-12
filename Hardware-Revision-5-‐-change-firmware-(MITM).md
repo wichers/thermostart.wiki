@@ -1,4 +1,4 @@
-In order to change the firmware on the revision 5 of the Thermosmart a firmware push from the webserver needs to take place. As the Thermosmart is cloud connected, we have to simulate that functionality. There are four steps to take, which can certainly be also done with Linux, but in Windows are very easy to do. 
+In order to change the firmware on the revision 5 of the Thermosmart a firmware push from the webserver needs to take place. As the Thermosmart is cloud connected, we have to simulate that functionality. There are four steps to take, which can certainly be done with Linux, but are very easy to do with Windows 10/11. 
 
 1. Setup a Mobile WIFI Hotspot on your local machine
 2. Connect Thermosmart to your hotspot
